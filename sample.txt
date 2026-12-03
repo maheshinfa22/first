@@ -2,4 +2,5 @@ this is sample file
 this is second line added
 this is third line
 this is fourth line to test git diff
-
+this is line 1 by mahesh
+this is line 2 by mahesh
