@@ -4,3 +4,5 @@ this is third line
 this is fourth line to test git diff
 this is line 1 by mahesh
 this is line 2 by mahesh
+this is line1 by sneha
+this is line2 by sneha
